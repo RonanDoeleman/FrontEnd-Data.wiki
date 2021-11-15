@@ -22,3 +22,9 @@ Output:
 
 As you can see here is that the shape and position of the svg changes overtime. The possibilities are endless and you can be as creative as you want to be!
 
+
+***
+
+## Day 2
+
+The next day we had a presentation about d3, Data-Driven Documents. We had an example of someone who used data from a weather api and made an interactive visualisation with it. The goal was to create our own barchart with data from an own chosen api or the dataset from week 1.
