@@ -28,3 +28,5 @@ As you can see here is that the shape and position of the svg changes overtime. 
 ## Day 2
 
 The next day we had a presentation about d3, Data-Driven Documents. We had an example of someone who used data from a weather api and made an interactive visualisation with it. The goal was to create our own barchart with data from an own chosen api or the dataset from week 1.
+
+For me this was actually quite frustrating to make because it did not work the way i wanted to. Implementing d3 and get it to work did not go smooth. I thought i downloaded it in the right way but it still would not output data. After asking someone else he said i made a silly mistake. I imported the d3 library in the wrong manner. Luckily, when we fixed it it worked.
