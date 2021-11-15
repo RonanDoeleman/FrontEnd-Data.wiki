@@ -6,7 +6,6 @@ Here is a piece of my code:
 
 SVG:
 
-file:///Users/ronan/Desktop/Screenshot%202021-11-15%20at%2014.23.20.png
 
 
 CSS:
