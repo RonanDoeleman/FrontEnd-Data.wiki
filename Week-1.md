@@ -11,3 +11,7 @@ SVG:
 CSS:
 
 <img width="488" alt="Screenshot 2021-11-15 at 14 23 55" src="https://user-images.githubusercontent.com/56078226/141792038-4849be90-84f8-40c9-8334-5e08a0d07bc0.png">
+
+Output:
+
+![Screenshot 2021-11-15 at 14 44 20](https://user-images.githubusercontent.com/56078226/141792231-3caeb0f5-f7bf-471c-9575-5b1edd2d84e7.png)
