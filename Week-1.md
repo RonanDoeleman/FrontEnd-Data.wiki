@@ -5,8 +5,6 @@ The first day we had a presentation about svg's. How are these files made up of 
 Here is a piece of my code:
 
 SVG:
-
 <img width="571" alt="Screenshot 2021-11-15 at 14 23 20" src="https://user-images.githubusercontent.com/56078226/141791669-7a5afa65-57ff-4585-843e-994fc27c7b05.png">
-
 
 CSS:
