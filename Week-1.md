@@ -44,4 +44,5 @@ Barchart:
 
 Code:
 
+<img width="862" alt="Screenshot 2021-11-15 at 15 02 49" src="https://user-images.githubusercontent.com/56078226/141794985-c3326197-9caf-4742-a057-5ee3ce0e972d.png">
 
