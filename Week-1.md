@@ -39,3 +39,9 @@ On the third day i tried using data from an external api and tried to make an vi
 
 Barchart:
 
+![Screenshot 2021-11-11 at 16 49 55](https://user-images.githubusercontent.com/56078226/141794777-f1e7ed2f-87dd-4305-badc-712d51c9177c.png)
+
+
+Code:
+
+
