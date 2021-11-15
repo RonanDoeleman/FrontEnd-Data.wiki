@@ -30,3 +30,12 @@ As you can see here is that the shape and position of the svg changes overtime. 
 The next day we had a presentation about d3, Data-Driven Documents. We had an example of someone who used data from a weather api and made an interactive visualisation with it. The goal was to create our own barchart with data from an own chosen api or the dataset from week 1.
 
 For me this was actually quite frustrating to make because it did not work the way i wanted to. Implementing d3 and get it to work did not go smooth. I thought i downloaded it in the right way but it still would not output data. After asking someone else he said i made a silly mistake. I imported the d3 library in the wrong manner. Luckily, when we fixed it it worked.
+
+***
+
+## Day 3
+
+On the third day i tried using data from an external api and tried to make an visualisation with it. This did not go too well. Even though i watched a lot of video's it gave an error that it could not retrieve data from the api. That's why i first tried to make something with d3 using data from a local data.json file. But this till would not work like it should work. Then i tried making something with data i implemented myself. So the data was real but i rewrote it locally. This finally worked and i created my first d3 barchart.
+
+Barchart:
+
