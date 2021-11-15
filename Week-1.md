@@ -9,3 +9,5 @@ SVG:
 <img width="571" alt="Screenshot 2021-11-15 at 14 23 20" src="https://user-images.githubusercontent.com/56078226/141791669-7a5afa65-57ff-4585-843e-994fc27c7b05.png">
 
 CSS:
+
+<img width="488" alt="Screenshot 2021-11-15 at 14 23 55" src="https://user-images.githubusercontent.com/56078226/141792038-4849be90-84f8-40c9-8334-5e08a0d07bc0.png">
