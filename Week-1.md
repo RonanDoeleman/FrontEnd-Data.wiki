@@ -4,16 +4,10 @@ The first day we had a presentation about svg's. How are these files made up of 
 
 Here is a piece of my code:
 
-import './App.css';
+SVG:
 
-function App() {
-  return (
-    <div className="App">
-      <svg xmlns="http://www.w3.org/2000/svg">
-        <circle cx="50" cy="50" r="50" fill="blue"/>
-      </svg>
-    </div>
-  );
-}
 
-export default App;
+
+
+
+CSS:
