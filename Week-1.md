@@ -53,3 +53,5 @@ Code:
 
 Since i only got data from an own made array of data, i now tried to link an api with data to display. This was quite challenging for me because i have had never done it before. I used the same api as i used in the functional programming course. The pokemon api. 
 
+<img width="1270" alt="Screenshot 2021-11-17 at 16 12 08" src="https://user-images.githubusercontent.com/56078226/142227192-dbbc3645-82c7-4b68-8406-1d7378df94a5.png">
+
