@@ -55,3 +55,4 @@ Since i only got data from an own made array of data, i now tried to link an api
 
 <img width="1270" alt="Screenshot 2021-11-17 at 16 12 08" src="https://user-images.githubusercontent.com/56078226/142227192-dbbc3645-82c7-4b68-8406-1d7378df94a5.png">
 
+<img width="795" alt="Screenshot 2021-11-17 at 16 12 28" src="https://user-images.githubusercontent.com/56078226/142227358-d58b8413-8598-4be6-96fe-9351c0dc78c5.png">
