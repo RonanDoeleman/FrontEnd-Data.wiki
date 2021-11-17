@@ -33,7 +33,7 @@ For me this was actually quite frustrating to make because it did not work the w
 
 ***
 
-## Day 3
+## Day 3 & 4
 
 On the third day i tried using data from an external api and tried to make an visualisation with it. This did not go too well. Even though i watched a lot of video's it gave an error that it could not retrieve data from the api. That's why i first tried to make something with d3 using data from a local data.json file. But this till would not work like it should work. Then i tried making something with data i implemented myself. So the data was real but i rewrote it locally. This finally worked and i created my first d3 barchart.
 
@@ -48,4 +48,8 @@ Code:
 
 <img width="929" alt="Screenshot 2021-11-15 at 15 04 27" src="https://user-images.githubusercontent.com/56078226/141795180-f71ae4d5-4169-4236-a610-31fd9d823cde.png">
 
+
+## Day 5
+
+Since i only got data from an own made array of data, i now tried to link an api with data to display. This was quite challenging for me because i have had never done it before. I used the same api as i used in the functional programming course. The pokemon api. 
 
