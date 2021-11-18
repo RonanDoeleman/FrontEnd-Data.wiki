@@ -59,4 +59,4 @@ Since i only got data from an own made array of data, i now tried to link an api
 
 ![Screenshot 2021-11-18 at 14 43 26](https://user-images.githubusercontent.com/56078226/142426588-3ff0a220-410c-4fdb-aa20-1dfff587dfac.png)
 
-With this code above i finally made a simple barchart with data i got from the pokemon api! Where i got stuck was when i tried to retrieve the data from the api. It would still be in the promise function and i could not get it visualized with d3 code. I then wrote a function getPokemonData(pokemons) to get all the info about the pokemons i needed and use it afterwards in d3.
+With this code above i finally made a simple barchart with data i got from the pokemon api! Where i got stuck was when i tried to retrieve the data from the api. It would still be in the promise function and i could not get it visualized with d3 code. I then wrote a function getPokemonData(pokemons) to get all the info about the pokemons i needed and so i could use it afterwards with d3.
