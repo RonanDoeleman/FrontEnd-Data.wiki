@@ -8,5 +8,6 @@ The goal was to create a data visualisation (using the d3 library) based on give
 ## Week 1
 In this week the goal was to learn how we could retrieve data from an external dataset and create an interactive visualisation with this data. We also learned what svg files are and what they are made up of. We used keyframes to manipulate and animate the svg's.
 
+# 📕 Logbook
 ## Week 2
 In the second week we had to gather data from an external API, this was the first time doing this so this was quite the challenge for me.
