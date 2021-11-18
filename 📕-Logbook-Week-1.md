@@ -52,7 +52,7 @@ Code:
 <img width="929" alt="Screenshot 2021-11-15 at 15 04 27" src="https://user-images.githubusercontent.com/56078226/141795180-f71ae4d5-4169-4236-a610-31fd9d823cde.png">
 
 
-## Day 5
+## Day 5 & 6
 
 Since i only got data from an own made array of data, i now tried to link an api with data to display. This was quite challenging for me because i have had never done it before. I used the same api as i used in the functional programming course. The pokemon api. 
 
