@@ -1,4 +1,3 @@
-# 📕 Logbook
 ## Week 1
 In this week the goal was to learn how we could retrieve data from an external dataset and create an interactive visualisation with this data. We also learned what svg files are and what they are made up of. We used keyframes to manipulate and animate the svg's.
 
