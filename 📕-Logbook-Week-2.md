@@ -6,3 +6,5 @@ The first thing i did was make chart labels so that the information you read is 
 Code:
 
 <img width="552" alt="Screenshot 2021-11-18 at 15 02 23" src="https://user-images.githubusercontent.com/56078226/142429764-69b4dfa4-93ea-4d46-ac7f-91461bb5a713.png">
+
+![Screenshot 2021-11-18 at 15 04 34](https://user-images.githubusercontent.com/56078226/142430115-2ef06ad1-8f9d-43bf-97f8-c53cde89ee1b.png)
